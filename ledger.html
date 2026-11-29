@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#43151f">
+    <meta name="description" content="The Red Kingdom Saga, Season Two. A field guide for the Veilbreakers in Aetherra.">
+    <title>Cartographer’s Ledger | The Veilbreakers</title>
+    <link rel="icon" href="assets/compass.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/site.css">
+    <script defer src="assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="mastin">
+        <a class="brand" href="index.html"><img src="assets/compass.svg" width="46" height="46" alt=""><span>The Veilbreakers<small>The Red Kingdom Saga</small></span></a>
+        <nav aria-label="Field guide">
+          <a href="index.html">Overview</a>
+          <a href="ledger.html" aria-current="page">Ledger</a>
+          <a href="riddles.html">Riddles</a>
+          <a href="maps.html">Maps</a>
+          <a href="notes.html">Notes</a>
+          <a href="echoes.html">Echoes</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="sheet">
+        <div class="page-intro">
+          <div class="eyebrow"><span></span>Route ledger</div>
+          <h1>Cartographer’s Ledger</h1>
+          <p>From the Old Ferry Landing to the Exchange Gate. The lines trace magical connections rather than physical distances.</p>
+        </div>
+        <section class="viewer" data-viewer aria-label="Passage schematic viewer">
+          <div class="viewer-bar">
+            <span class="viewer-name">Passage schematic</span>
+            <div class="zoom">
+              <button type="button" aria-label="Zoom out" data-zoom="-1">−</button>
+              <output aria-label="Zoom level">100%</output>
+              <button type="button" aria-label="Zoom in" data-zoom="1">+</button>
+              <button type="button" data-fit>Fit</button>
+            </div>
+          </div>
+          <div class="viewport" tabindex="0" role="region" aria-label="Passage schematic. When zoomed, use arrow keys or swipe to pan.">
+            <img src="assets/route-ledger.svg" alt="Old Ferry Landing, Forgotten Passage Junction, Crosswind Relay, then Exchange Gate. The four connections are listed below.">
+          </div>
+          <div class="viewer-caption">
+            <span>Use + to magnify. Swipe or use arrow keys to pan.</span>
+            <a href="assets/route-ledger.svg">Open original ↗</a>
+          </div>
+        </section>
+        <div class="ruled">
+          <h2>Ledger annotations</h2>
+          <span aria-hidden="true"></span>
+        </div>
+        <dl class="annotations">
+          <div>
+            <dt><i class="keyline market" aria-hidden="true"></i>Market connection</dt>
+            <dd>Known route.</dd>
+          </div>
+          <div>
+            <dt><i class="keyline water" aria-hidden="true"></i>Water connection</dt>
+            <dd>Known route.</dd>
+          </div>
+          <div>
+            <dt><i class="keyline scar" aria-hidden="true"></i>Crimson-scarred line</dt>
+            <dd>Damaged return.</dd>
+          </div>
+          <div>
+            <dt><i class="keyline confluence" aria-hidden="true"></i>Confluence connection</dt>
+            <dd>Active signal.</dd>
+          </div>
+        </dl>
+      </div>
+    </main>
+    <footer class="footer">
+      <span>KC Girlies <i>✧</i> The Red Kingdom Saga</span>
+      <span>Season Two   /   Session IV</span>
+    </footer>
+  </body>
+</html>

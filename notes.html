@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#43151f">
+    <meta name="description" content="The Red Kingdom Saga, Season Two. A field guide for the Veilbreakers in Aetherra.">
+    <title>Expedition Notes | The Veilbreakers</title>
+    <link rel="icon" href="assets/compass.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/site.css">
+    <script defer src="assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="mastin">
+        <a class="brand" href="index.html"><img src="assets/compass.svg" width="46" height="46" alt=""><span>The Veilbreakers<small>The Red Kingdom Saga</small></span></a>
+        <nav aria-label="Field guide">
+          <a href="index.html">Overview</a>
+          <a href="ledger.html">Ledger</a>
+          <a href="riddles.html">Riddles</a>
+          <a href="maps.html">Maps</a>
+          <a href="notes.html" aria-current="page">Notes</a>
+          <a href="echoes.html">Echoes</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="sheet">
+        <div class="page-intro">
+          <div class="eyebrow"><span></span>Field journal</div>
+          <h1>Expedition Notes</h1>
+          <p>Keep what you hear, what you suspect, and what you promised along the way.</p>
+        </div>
+        <p class="device"><span aria-hidden="true">✧</span> Saved on this device only. Other players keep their own copies.</p>
+        <p class="save-issue" role="status"></p>
+        <div class="journal">
+          <label class="field">Discoveries<textarea data-note="discoveries" rows="4"></textarea></label>
+          <label class="field">Questions<textarea data-note="questions" rows="4"></textarea></label>
+          <label class="field">Suspicions<textarea data-note="suspicions" rows="4"></textarea></label>
+          <label class="field">Promises<textarea data-note="promises" rows="4"></textarea></label>
+          <label class="field">NPC conversations<textarea data-note="npc-conversations" rows="4"></textarea></label>
+          <label class="field">Proposed plans<textarea data-note="proposed-plans" rows="4"></textarea></label>
+        </div>
+        <div class="form-actions">
+          <button class="primary" type="button" id="copy">Copy all notes</button>
+          <button class="secondary" type="button" id="download">Download as text</button>
+        </div>
+        <p id="note-status" class="hint" role="status">Your journal autosaves as you write.</p>
+        <label id="copy-fallback" class="field" hidden>Copy the selected journal text<textarea readonly rows="7"></textarea></label>
+      </div>
+    </main>
+    <footer class="footer">
+      <span>KC Girlies <i>✧</i> The Red Kingdom Saga</span>
+      <span>Season Two   /   Session IV</span>
+    </footer>
+  </body>
+</html>
